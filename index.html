@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="top">
+  <h2 id="title">Реєстрація</h2>
+  <button id="langBtn">EN</button>
+</div>
+
+<form id="form">
+  <label id="loginLabel">Логін
+    <input id="login" required>
+  </label>
+  <label id="emailLabel">Email
+    <input id="email" type="email" required>
+  </label>
+  <label id="passLabel">Пароль
+    <input id="password" type="password" required>
+  </label>
+  <div id="error" class="error"></div>
+  <button id="regBtn" type="submit">Зареєструватися</button>
+</form>
+
+<div class="welcome" id="welcome"></div>
+<button id="clearBtn">Очистити всі дані</button>
+
+<script src="main.js"></script>
+
+</body>
+</html>
